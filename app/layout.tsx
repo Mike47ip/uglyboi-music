@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Waveland – Discover & Promote Music",
+  title: "Armstrong Discover & Promote Music",
   description:
     "The home for discovering trending Afrobeats, Afropop, Highlife, Trap and more. Promote your music to millions.",
   openGraph: {
-    title: "Waveland",
+    title: "Armstrong",
     description: "Discover & promote the hottest tracks.",
     type: "website",
   },

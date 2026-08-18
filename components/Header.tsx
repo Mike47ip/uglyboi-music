@@ -22,7 +22,7 @@ export default function Header({ search, onSearchChange }: HeaderProps) {
             🎵
           </div>
           <span className="text-white font-black text-xl tracking-tight">
-            WAVELAND
+            ARMSTRONG
           </span>
         </div>
 
